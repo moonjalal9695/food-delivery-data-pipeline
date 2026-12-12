@@ -48,3 +48,9 @@ Python, pandas, Google BigQuery (SQL), GitHub
 ## Data source
 
 Food delivery orders dataset (kaggle).
+
+## Dashboard
+
+![Dashboard](dashboard.png)
+
+Live report: [Open in Looker Studio]([YOUR_LINK_HERE](https://datastudio.google.com/s/oDT59FFz2C8))
