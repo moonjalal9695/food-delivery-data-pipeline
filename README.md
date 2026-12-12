@@ -54,4 +54,5 @@ Food delivery orders dataset (kaggle).
 ![Dashboard](dashboard.JPG)
 
 Live report: [Open in Looker Studio](https://datastudio.google.com/s/uNoUnKC1wA8)
-note(link will be disable after 30 days)
+> Note: the BigQuery sandbox expires tables after 60 days, so the live report
+> may stop showing data. See `dashboard.JPG` for a snapshot.
