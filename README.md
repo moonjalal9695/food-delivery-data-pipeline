@@ -53,4 +53,5 @@ Food delivery orders dataset (kaggle).
 
 ![Dashboard](dashboard.JPG)
 
-Live report: [Open in Looker Studio]([YOUR_LINK_HERE](https://datastudio.google.com/s/oDT59FFz2C8))
+Live report: [Open in Looker Studio](https://datastudio.google.com/s/uNoUnKC1wA8)
+note(link will be disable after 30 days)
